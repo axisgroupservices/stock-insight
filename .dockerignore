@@ -1,0 +1,7 @@
+.cache
+.m2
+.env
+target
+copilot
+.git
+.vscode

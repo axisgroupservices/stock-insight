@@ -1,0 +1,4 @@
+name: dev
+type: Environment
+observability:
+  container_insights: true
